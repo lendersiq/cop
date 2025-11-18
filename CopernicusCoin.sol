@@ -8,6 +8,7 @@ import "hardhat/console.sol";
 /*
 1) Show the code
 2) Compile the code
+    - show machine code
 3) Deploy the code
     - Deploy the contract with 1,000,000 COP
     - Deploy the Chainlink Oracle contract
